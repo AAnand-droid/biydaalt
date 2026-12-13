@@ -1,0 +1,33 @@
+<html>
+<head>
+        <style>
+        body{
+background-color:lightblue;
+padding: 3px;
+}
+a{
+text-decoration:none;
+}
+    </style>
+</head>
+<body>
+    <p>Гараас k бүхэл тоо өгөгдсөн бол тоог урвуул. /4569→ 9654/</p>
+    <a href="Untitled-1.html">1 bodlogo</a>
+    <a href="Untitled-2.html">2 bodlogo</a>
+    <a href="Untitled-3.html">3 bodlogo</a>
+<input type="number" id="k">
+<button onclick="bodoh()"></button>
+<script>
+function bodoh(){
+var k=Number(document.getElementById("k").value);
+var s=0;
+while(k>0){
+var c=k%10;
+s=s*10+c;
+k=Math.floor(k/10);
+}
+window.alert(s);
+}
+</script>
+</body>
+</html>

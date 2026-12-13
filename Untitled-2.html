@@ -1,0 +1,31 @@
+<html>
+<head>
+        <style>
+        body{
+background-color:lightblue;
+padding: 4px;
+}
+a{
+text-decoration:none;
+}
+    </style>
+</head>
+<body>
+    <p>Гараас b тоо өгөгдсөн бол 1-ээс b хүртэлх тоонуудын нийлбэрийг ол.</p>
+    <a href="Untitled-1.html">1 bodlogo</a>
+    <a href="Untitled-2.html">2 bodlogo</a>
+    <a href="Untitled-3.html">3 bodlogo</a>
+<input type="number" id="b">
+<button onclick="bodoh()">Bodoh</button>
+<script>
+function bodoh(){
+var b=Number(document.getElementById("b").value);
+var s=0;
+for(var i=1;i<=b;i++){
+s=s+i;
+}
+window.alert(s);
+}
+</script>
+</body>
+</html>
